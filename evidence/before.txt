@@ -1,0 +1,5 @@
+Starting audit...
+[ERROR] test\RegistrationSystemTest.java:76: Line is longer than 110 characters (found 112). [LineLength]
+[ERROR] test\RegistrationSystemTest.java:84: Line is longer than 110 characters (found 112). [LineLength]
+[ERROR] test\RegistrationSystemTest.java:106: Line is longer than 110 characters (found 117). [LineLength]
+Audit done.
